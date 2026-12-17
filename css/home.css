@@ -3,18 +3,6 @@
    larger type throughout and no numbered labels. */
 
 :root{
-  --img-hero:url(../img/herowin.jpg);
-  --img-bags:url(../img/bags.jpg);
-  --img-analytics:url(../img/analytics.jpg);
-  --img-openboxes:url(../img/openboxes.jpg);
-  --img-pointing:url(../img/pointing.jpg);
-  --img-swatches:url(../img/swatches.jpg);
-  --img-code:url(../img/code.jpg);
-  --img-monitor:url(../img/monitor.jpg);
-  --img-card:url(../img/card.jpg);
-  --img-trio:url(../img/trio.jpg);
-  --img-lamp:url(../img/lamp.jpg);
-  --img-drawing:url(../img/drawing.jpg);
   --shade:linear-gradient(90deg,rgba(10,10,10,.72) 0%,rgba(10,10,10,.35) 65%,rgba(10,10,10,.15) 100%),linear-gradient(180deg,rgba(10,10,10,.1) 0%,rgba(10,10,10,.45) 50%,rgba(10,10,10,.88) 100%);
   --r:28px;
 }
@@ -172,3 +160,7 @@
 @keyframes reveal{from{opacity:0;transform:translateY(80px)}}
 @keyframes lift{to{transform:translateY(-120px);opacity:.2}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Photos: each section gets its pictures only when it comes near the screen */
+.near,html:not(.js){--img-hero:url(../img/herowin-1600.webp);--img-bags:url(../img/bags-1600.webp);--img-analytics:url(../img/analytics-1600.webp);--img-openboxes:url(../img/openboxes-1600.webp);--img-pointing:url(../img/pointing-1600.webp);--img-swatches:url(../img/swatches-1600.webp);--img-code:url(../img/code-1600.webp);--img-monitor:url(../img/monitor-1600.webp);--img-card:url(../img/card-1600.webp);--img-trio:url(../img/trio-1600.webp);--img-lamp:url(../img/lamp-1600.webp);--img-drawing:url(../img/drawing-1600.webp);}
+@media (max-width:800px){.near,html:not(.js){--img-hero:url(../img/herowin-800.webp);--img-bags:url(../img/bags-800.webp);--img-analytics:url(../img/analytics-800.webp);--img-openboxes:url(../img/openboxes-800.webp);--img-pointing:url(../img/pointing-800.webp);--img-swatches:url(../img/swatches-800.webp);--img-code:url(../img/code-800.webp);--img-monitor:url(../img/monitor-800.webp);--img-card:url(../img/card-800.webp);--img-trio:url(../img/trio-800.webp);--img-lamp:url(../img/lamp-800.webp);--img-drawing:url(../img/drawing-800.webp);}}

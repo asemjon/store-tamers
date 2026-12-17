@@ -98,3 +98,13 @@
     });
   });
 })();
+
+/* near-screen: load each section's photos shortly before it scrolls into view */
+(function () {
+  var els = document.querySelectorAll('section:not(.near), [data-ph]:not(.near)');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('near'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('near'); io.unobserve(e.target); } });
+  }, { rootMargin: '900px 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
