@@ -152,3 +152,19 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:900px){.proj:first-child{grid-column:auto}.proj:first-child::before{aspect-ratio:16/10}}
 .hero .ph{background:rgba(245,243,238,.16);color:#F5F3EE}
+
+/* Wide screens (up to the 1900px layout): type grows with the page */
+@media (min-width:1680px){
+  .hero .display-md{font-size:min(10vw,196px)}
+  .h2{font-size:min(7.6vw,148px)}
+  .h2-sm{font-size:min(6.6vw,128px)}
+  .out h3{font-size:min(6.8vw,128px)}
+  .step h3{font-size:min(4.2vw,78px)}
+  .proj h3{font-size:min(3.8vw,72px)}
+  .cta-band .h2{font-size:min(8.6vw,168px)}
+  .grid.g3 .h3{font-size:min(3vw,54px)}
+  .lead,.out p{font-size:26px}
+  .nav-link{font-size:15px}
+}
+/* Phones: buttons stay on one line */
+@media (max-width:480px){.btn{padding:0 20px;letter-spacing:.06em;font-size:14px}}

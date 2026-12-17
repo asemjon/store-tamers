@@ -164,3 +164,17 @@
 /* Photos: each section gets its pictures only when it comes near the screen */
 .near,html:not(.js){--img-hero:url(../img/herowin-1600.webp);--img-bags:url(../img/bags-1600.webp);--img-analytics:url(../img/analytics-1600.webp);--img-openboxes:url(../img/openboxes-1600.webp);--img-pointing:url(../img/pointing-1600.webp);--img-swatches:url(../img/swatches-1600.webp);--img-code:url(../img/code-1600.webp);--img-monitor:url(../img/monitor-1600.webp);--img-card:url(../img/card-1600.webp);--img-trio:url(../img/trio-1600.webp);--img-lamp:url(../img/lamp-1600.webp);--img-drawing:url(../img/drawing-1600.webp);}
 @media (max-width:800px){.near,html:not(.js){--img-hero:url(../img/herowin-800.webp);--img-bags:url(../img/bags-800.webp);--img-analytics:url(../img/analytics-800.webp);--img-openboxes:url(../img/openboxes-800.webp);--img-pointing:url(../img/pointing-800.webp);--img-swatches:url(../img/swatches-800.webp);--img-code:url(../img/code-800.webp);--img-monitor:url(../img/monitor-800.webp);--img-card:url(../img/card-800.webp);--img-trio:url(../img/trio-800.webp);--img-lamp:url(../img/lamp-800.webp);--img-drawing:url(../img/drawing-800.webp);}}
+
+/* Wide screens (up to the 1900px layout): type grows with the page */
+@media (min-width:1680px){
+  .hero .display{font-size:min(12vw,232px)}
+  .h2{font-size:min(7.6vw,148px)}
+  .out h3{font-size:min(6.8vw,130px)}
+  .index-name{font-size:min(9.6vw,188px)}
+  .step h3{font-size:min(4.2vw,80px)}
+  .flow{font-size:min(5.2vw,100px)}
+  .lead,.out p{font-size:26px}
+  .nav-link{font-size:15px}
+}
+/* Phones: buttons stay on one line */
+@media (max-width:480px){.btn{padding:0 20px;letter-spacing:.06em;font-size:14px}}
