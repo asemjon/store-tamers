@@ -181,3 +181,7 @@
 /* Where we work: each item stays on one line; lines break only between items */
 .flow span{white-space:nowrap}
 .flow span::after{white-space:normal}
+
+/* Outlined buttons on hover: text always contrasts with the fill */
+.btn-ghost:hover{background:#121212;border-color:#121212;color:#F5F3EE}
+:is(.hero,.dark,.dark-2,.glow,.cta-band,.report-band,.photo-bg,.out,.step) .btn-ghost:hover{background:#F5F3EE;border-color:#F5F3EE;color:#121212}
