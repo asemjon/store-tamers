@@ -188,3 +188,8 @@
 /* Where we work: every second item in the accent colour; the commas stay in the text colour */
 .flow span:nth-child(even){color:var(--ox,#7A1F1F)}
 .flow span:nth-child(even)::after{color:var(--text,#121212)}
+/* Where we work: lines run edge to edge; extra space goes between categories, never inside a name. Last line stays left. */
+@media (min-width:700px){
+  .flow{max-width:none;display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:.32em}
+  .flow::after{content:"";flex:auto}
+}
