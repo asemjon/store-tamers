@@ -26,6 +26,8 @@ ul,ol{list-style:none}
 a{color:inherit}
 img,svg{display:block;max-width:100%}
 h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-0.01em;text-wrap:balance}
+/* Bodoni Moda optical size: fixed at 28 wherever the display font is used */
+h1,h2,h3,.kicker,.brand,.widget-title,.st,.ab div,.brands-row,.out-num,.index-num,.index-name,.promises li::before,.step-n,.plan-name,.plan-price,.faq summary,.flow,.kpi strong,.form-ok,.legal-date,.footer-big{font-variation-settings:"opsz" 28}
 em{font-style:italic;color:inherit}
 main:focus{outline:none}
 :focus-visible{outline:2px solid var(--ox);outline-offset:4px}
