@@ -172,3 +172,7 @@
 /* Outlined buttons on hover: text always contrasts with the fill */
 .btn-ghost:hover{background:#121212;border-color:#121212;color:#F5F3EE}
 :is(.hero,.dark,.dark-2,.glow,.cta-band,.report-band,.photo-bg,.out,.step) .btn-ghost:hover{background:#F5F3EE;border-color:#F5F3EE;color:#121212}
+/* Price teasers on service pages: a short summary that links to the pricing page */
+.price-teaser .section-head{margin-bottom:0}
+.price-teaser .btn-row{padding-left:20px}
+@media (max-width:900px){.price-teaser .btn-row{padding-left:0}}
