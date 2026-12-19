@@ -194,3 +194,5 @@
   .flow{max-width:none;font-size:3.86cqi;display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:.32em}
   .flow::after{content:"";flex:auto}
 }
+/* Contact: the section is dark, so its background variable is dark too (selected "I need" pill: dark text on light fill) */
+#contact{--bg:#121212}
