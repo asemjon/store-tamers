@@ -4,7 +4,7 @@
 
   /* Where the contact form sends. GitHub Pages has no server, so the form
      opens the visitor's email app with the message filled in. */
-  var CONTACT_EMAIL = ''; // e.g. 'hello@yourdomain.com'
+  var CONTACT_EMAIL = 'asemjon@gmail.com';
 
   var reduceMotion = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -1,0 +1,23 @@
+# Store Tamers
+
+> Store Tamers is a Shopify and Shopify Plus agency based in Calgary, Alberta, serving brands across Canada and the United States. We build, fix, maintain and grow Shopify stores. Every price is in Canadian dollars and approved by the client before work starts.
+
+Key facts:
+- Services: Shopify store design and development; migrations to Shopify from WooCommerce, Magento, BigCommerce and others; Shopify bug fixes and technical support; monthly Shopify maintenance and support plans; Shopify conversion rate optimization (CRO), speed optimization and A/B testing; white label work for agencies.
+- Pricing (CAD): store builds from $8,000 (premium theme, 3–5 weeks), $25,000 (custom design, 8–12 weeks) and $50,000 (complex Shopify Plus or headless, 12–20 weeks), fixed after discovery. Maintenance plans: $1,500, $3,500 and $6,500 a month (10, 25 and 50 credits), month to month with 30 days' notice. Fixes and projects: $175 per credit; one credit is about one hour of senior work. Prepaid blocks: 20 credits for $3,150, 40 credits for $5,950. Urgent work outside business hours: 1.5× credits.
+- Promises: every estimate approved before billing; fixed prices for builds; every change tested on a private copy of the store first; the client owns everything built; no lock-in; senior people only.
+- Experience: the team has built and supported Shopify and Shopify Plus stores for brands including Delta Air Lines, Figma, Chick-fil-A, Diageo (Malts.com), G/FORE, Peter Millar, Beautyhabit and Henschke, directly and through agency partners.
+- Contact: through the form at https://asemjon.github.io/store-tamers/#contact. Replies within one business day.
+
+## Pages
+- [Home](https://asemjon.github.io/store-tamers/): services, promises and experience
+- [Build](https://asemjon.github.io/store-tamers/build.html): Shopify store design, development and migration
+- [Fix](https://asemjon.github.io/store-tamers/fix.html): Shopify bug fixes and technical support
+- [Care](https://asemjon.github.io/store-tamers/care.html): Shopify maintenance and support plans
+- [Grow](https://asemjon.github.io/store-tamers/grow.html): Shopify CRO, speed optimization and A/B testing
+- [Pricing](https://asemjon.github.io/store-tamers/pricing.html): prices for builds, plans, fixes and projects
+- [Work](https://asemjon.github.io/store-tamers/work.html): portfolio of Shopify and Shopify Plus stores
+
+## Optional
+- [Privacy Policy](https://asemjon.github.io/store-tamers/privacy.html)
+- [Terms of Service](https://asemjon.github.io/store-tamers/terms.html)

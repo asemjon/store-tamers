@@ -188,9 +188,9 @@
 /* Where we work: every second item in the accent colour; the commas stay in the text colour */
 .flow span:nth-child(even){color:var(--ox,#7A1F1F)}
 .flow span:nth-child(even)::after{color:var(--text,#121212)}
-/* Where we work: five lines of three, edge to edge. Type is sized from the column width (cqi) and the item order in index.html is tuned to it; reorder or rename items and the lines will need rechecking. extra space goes between categories, never inside a name. Last line stays left. */
+/* Where we work: three lines of three, edge to edge. Type is sized from the column width (cqi) and the item order in index.html is tuned to it; reorder or rename items and the lines will need rechecking. extra space goes between categories, never inside a name. Last line stays left. */
 @media (min-width:700px){
   .wrap:has(>.flow){container-type:inline-size}
-  .flow{max-width:none;font-size:4.06cqi;display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:.32em}
+  .flow{max-width:none;font-size:3.86cqi;display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:.32em}
   .flow::after{content:"";flex:auto}
 }
