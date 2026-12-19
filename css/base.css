@@ -129,9 +129,6 @@ a:hover .arrow{transform:translateX(5px)}
 .st{font-family:var(--display);font-style:italic;font-size:17px;text-align:right}
 .st.warn{color:var(--ox)}
 .widget-btn{width:100%}
-.meter{height:1px;margin:0 0 20px;background:var(--hair)}
-.meter span{display:block;height:3px;margin-top:-1px;background:var(--ink)}
-.w-20{width:20%}.w-30{width:30%}.w-50{width:50%}.w-70{width:70%}.w-85{width:85%}.w-100{width:100%}
 .ab{display:grid;grid-template-columns:1fr 1fr;margin:0 0 20px;border:1px solid var(--ink)}
 .ab div{display:flex;align-items:flex-end;height:72px;padding:10px 12px;font-family:var(--display);font-size:18px}
 .ab div+div{border-left:1px solid var(--ink)}
